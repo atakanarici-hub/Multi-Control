@@ -2,11 +2,11 @@
 
 Telefonu ve bilgisayarı aynı Wi-Fi ağında kablosuz kullan. PC ekranını telefondan yönetebilir, telefonu ikinci ekrana dönüştürebilir, ses, dosya ve pano metni aktarabilirsin. Uygulama iki cihazda da **Bridge** adıyla açılır.
 
-**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.0/Multi-Control-Windows-1.8.0-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.0/Multi-Control-Android-1.8.apk)
+**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.1/Multi-Control-Windows-1.8.1-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.1/Multi-Control-Android-1.8.apk)
 
 Windows 10 22H2 veya Windows 11 yüklü bir x64 bilgisayar ve kablosuz hata ayıklamayı destekleyen Android 11 veya daha yeni bir telefon gerekir. Windows kurulumu APK’yı da içerir.
 
-**[Windows 10 22H2 için ikinci ekran düzeltmesini indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.0/Multi-Control-Win10-1.8.0-Display-Fix.exe)** — Tam kurulum paketidir. Bridge’i sistem tepsisinden kapat, paketi çalıştır ve ikinci ekran sürücüsünü seçili bırak. Yönetici onayından sonra gerekirse bilgisayarı yeniden başlat. Android 1.8 aynı kalır.
+Kurulum Windows sürümünü otomatik algılar ve uygun sanal ekran sürücüsünü seçer. İkinci ekranı kullanmak istiyorsan sürücü seçeneğini açık bırak.
 
 ## Güncelleme
 
