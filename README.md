@@ -1,33 +1,26 @@
 # Multi Control
 
-Bridge ile Windows bilgisayarını ve Android telefonunu aynı Wi-Fi ağında birlikte kullan. Telefonu ikinci ekrana dönüştür, PC’yi dokunarak yönet, ses çıkışını seç, dosya ve pano metni aktar. Uygulama iki cihazda da **Bridge** adıyla görünür.
+Telefonu ve bilgisayarı aynı Wi-Fi ağında kablosuz kullan. PC ekranını telefondan yönetebilir, telefonu ikinci ekrana dönüştürebilir, ses, dosya ve pano metni aktarabilirsin. Uygulama iki cihazda da **Bridge** adıyla açılır.
 
-## Windows 1.7.1 ve Android 1.7
+**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.2/Multi-Control-Windows-1.7.2-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.2/Multi-Control-Android-1.7.apk)
 
-[Windows 11 x64 kurulumunu indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.1/Multi-Control-Windows-1.7.1-Setup.exe) · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.1/Multi-Control-Android-1.7.apk)
-
-Windows 11 x64 ve kablosuz hata ayıklama destekli Android 11 veya üzeri gerekir. Galaxy S21 FE ile denendi. Windows yükleyicisi kod imzalama sertifikası taşımıyor. İndirdiğin dosyanın SHA-256 değerini [sürüm sayfasındaki](https://github.com/atakanarici-hub/Multi-Control/releases/tag/v1.7.1) değerle karşılaştırabilirsin.
+Windows 10 22H2 veya Windows 11 yüklü bir x64 bilgisayar ve kablosuz hata ayıklamayı destekleyen Android 11 veya daha yeni bir telefon gerekir. Windows kurulumu APK’yı da içerir.
 
 ## İlk bağlantı
 
-1. PC’de önceki Bridge açıksa sistem tepsisinden **Bridge’den çık** seçeneğine tıkla. EXE’yi çalıştır ve Bridge’i aç. Başlangıçta çalışmayı kurulumda veya tepsi menüsünde seçebilirsin.
-2. APK’yı telefonda açıp kur. İstersen bu adımı atlayıp eşleştirmeden sonra PC’de **Telefon paneli → APK yükle / güncelle** seçeneğini kullan. Windows kurulumu aynı APK’yı içerir.
-3. İki cihazı aynı güvenilir Wi-Fi ağına bağla. Telefonda **Ayarlar → Telefon hakkında → Yazılım bilgileri → Yapım numarası** satırına yedi kez dokun. Menü adları üreticiye göre değişebilir.
-4. **Geliştirici seçenekleri → Kablosuz hata ayıklama → Eşleştirme koduyla cihaz eşleştir** bölümünü aç. Bu izin bilgisayara telefon üzerinde geniş yetki verir. Yalnızca kendi bilgisayarını eşleştir ve kodu paylaşma.
-5. Açılan penceredeki IP:port ve altı haneli kodu PC’de Bridge’in ilk bölümüne girip **Eşleştir** seçeneğine tıkla.
-6. Telefonda bir önceki sayfaya dön. Oradaki IP:port bilgisini Bridge’in ikinci bölümüne girip **Bağlan** seçeneğine tıkla. İki port genellikle farklıdır. Telefonda Bridge’i aç.
-7. Sonraki açılışlarda Bridge kayıtlı telefonu arar. Bağlantı bekleniyorsa aynı ağda olduğunu ve kablosuz hata ayıklamanın açık olduğunu kontrol et. PC’de **Yeniden bağlan** seçeneğini kullan. Ağ otomatik keşfi engelliyorsa güncel bağlantı adresini tekrar gir.
+1. Windows kurulumunu çalıştır ve Bridge’i aç. Güncelleme yapıyorsan önce sistem tepsisinden **Bridge’den çık** seçeneğini kullan.
+2. Telefonu ve PC’yi aynı güvenilir Wi-Fi ağına bağla. Telefonda **Ayarlar → Telefon hakkında** bölümünde **Yapım numarası** satırına yedi kez dokun. Bu satır **Yazılım bilgileri** altında olabilir.
+3. **Geliştirici seçenekleri → Kablosuz hata ayıklama → Eşleştirme koduyla cihaz eşleştir** yolunu aç. Bu işlem bilgisayara telefon üzerinde geniş yetki verir. Yalnızca kendi bilgisayarını eşleştir.
+4. Açılan penceredeki adresi (IP:port) ve altı haneli kodu PC’de ilk bölüme girip **Eşleştir**’e tıkla.
+5. Telefonda bir önceki sayfaya dön. Buradaki **IP adresi ve bağlantı noktası** değerini PC’de ikinci bölüme girip **Bağlan**’a tıkla. İki ekrandaki portlar genellikle farklıdır.
+6. Telefonda Bridge henüz kurulu değilse PC’de **Telefon paneli → APK yükle / güncelle** seçeneğini kullan. Ardından telefonda Bridge’i aç.
 
-## İsteğe bağlı özellikler
+Bridge sonraki açılışlarda telefonu otomatik arar. Bağlantı bekleniyorsa kablosuz hata ayıklamanın açık olduğunu kontrol et ve PC’de **Yeniden bağlan**’ı seç. Gerekirse 5. adımı güncel adresle tekrarla.
 
-- **İkinci ekran** için kurulumda seçili gelen sürücü seçeneğini açık bırak ve Windows yönetici isteğini onayla. Ekran kısa süre yanıp sönebilir. Yeni sürücü kurulumunda ayar dosyası yoksa S21 FE için 1560 × 720, 1872 × 864 ve 2340 × 1080 modları eklenir. Mevcut sürücü ve ayarlar korunur. Gerekirse Başlat → Multi Control → İkinci ekran sürücüsünü kur ile yeniden dene. Ana ekran yansıtma için sürücü gerekmez.
-- **Telefon mikrofonu** için Windows’ta Bridge → Telefon paneli → **VB-CABLE indir ve aç** seçeneğine tıkla. İnternet bağlantısı gerekir. Bridge resmi paketi indirir, doğrular ve açar. Üreticinin penceresinde Install Driver seçip bilgisayarı yeniden başlat. Bridge’de CABLE Input, görüşme uygulamasında CABLE Output seç. [VB-CABLE](https://vb-audio.com/Cable/) bağış desteklidir ve kendi kurulumuyla sunulur. Zaten kuruluysa bu adımı atla.
-- Kamera desteği Windows ve telefonun desteklediği özelliklere bağlıdır. Windows’un bağlı kamera özelliği için Windows’a Bağlantı eşleştirmesi ayrıca gerekir.
+## Özellikler
 
-## Kapatma ve kaldırma
+- **İkinci ekran** için kurulumda ekran sürücüsünü seçili bırak ve yönetici isteğini onayla. Telefonda **Bilgisayar ekranı** bölümünden konumu ve çözünürlüğü seç. Yalnızca ekran yansıtacaksan sürücü gerekmez.
+- **Telefon mikrofonu** için PC’de **Telefon paneli → VB-CABLE indir ve aç** seçeneğini kullan. **Install Driver** düğmesine tıkla ve PC’yi yeniden başlat. Bridge’de **CABLE Input**, görüşme uygulamasında **CABLE Output** seç.
+- **Windows 10’da** ses telefona aktarılırken bilgisayarın ses çıkışı açık kalır. Kamera önizlemesini Bridge’de kullanabilirsin. Telefonu Windows’un bağlı web kamerası olarak kullanmak için Windows 11 gerekir.
 
-Çarpı uygulamayı sistem tepsisine gizler. Tamamen kapatmak için tepsiden **Bridge’den çık** seçeneğini kullan. Windows Ayarları’ndan Multi Control’ü, telefondan Bridge’i kaldırabilirsin. Eşleştirme yetkisini iptal etmek için telefonda kablosuz hata ayıklama menüsünden bilgisayarı unut.
-
-## Bileşenler
-
-Windows paketi [scrcpy 5.2 ve ADB](https://github.com/Genymobile/scrcpy/releases/tag/v5.2) ile [NAudio 1.10.0](https://github.com/naudio/NAudio/tree/v1.10.0) içerir. Lisans bildirimleri kurulum klasöründedir. [Virtual Display Driver 26.12.3](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3) ve [NefCon 1.14.0](https://github.com/nefarius/nefcon/releases/tag/v1.14.0) Windows paketine dahildir. Bridge kaldırıldığında sistem sürücüleri korunur.
+Pencereyi kapatınca Bridge sistem tepsisinde çalışmaya devam eder. Tamamen kapatmak için tepsi simgesine sağ tıklayıp **Bridge’den çık**’ı seç.
