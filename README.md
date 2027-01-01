@@ -6,6 +6,8 @@ Telefonu ve bilgisayarı aynı Wi-Fi ağında kablosuz kullan. PC ekranını tel
 
 Windows 10 22H2 veya Windows 11 yüklü bir x64 bilgisayar ve kablosuz hata ayıklamayı destekleyen Android 11 veya daha yeni bir telefon gerekir. Windows kurulumu APK’yı da içerir.
 
+**[Windows 10 22H2 için ikinci ekran düzeltmesini indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.0/Multi-Control-Win10-1.8.0-Display-Fix.exe)** — Tam kurulum paketidir. Bridge’i sistem tepsisinden kapat, paketi çalıştır ve ikinci ekran sürücüsünü seçili bırak. Yönetici onayından sonra gerekirse bilgisayarı yeniden başlat. Android 1.8 aynı kalır.
+
 ## Güncelleme
 
 1.7.x kullanıyorsan önce sistem tepsisinden **Bridge’den çık** ile kapatıp yukarıdaki Windows kurulumunu bir kez çalıştır. Ardından **Telefon paneli → APK güncelle** ile telefonu güncelle. Yeniden eşleştirme gerekmez.
