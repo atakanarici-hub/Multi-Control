@@ -1,8 +1,8 @@
-# Multi Control
+﻿# Multi Control
 
 Telefonu ve bilgisayarı aynı Wi-Fi ağında kablosuz kullan. PC ekranını telefondan yönetebilir, telefonu ikinci ekrana dönüştürebilir, ses, dosya ve pano metni aktarabilirsin. Uygulama iki cihazda da **Bridge** adıyla açılır.
 
-**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.1/Multi-Control-Windows-1.8.1-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.1/Multi-Control-Android-1.8.apk)
+**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.2/Multi-Control-Windows-1.8.2-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.2/Multi-Control-Android-1.8.apk)
 
 Windows 10 22H2 veya Windows 11 yüklü bir x64 bilgisayar ve kablosuz hata ayıklamayı destekleyen Android 11 veya daha yeni bir telefon gerekir. Windows kurulumu APK’yı da içerir.
 
@@ -18,12 +18,13 @@ Kurulum Windows sürümünü otomatik algılar ve uygun sanal ekran sürücüsü
 
 1. Windows kurulumunu çalıştır ve Bridge’i aç. Güncelleme yapıyorsan önce sistem tepsisinden **Bridge’den çık** seçeneğini kullan.
 2. Telefonu ve PC’yi aynı güvenilir Wi-Fi ağına bağla. Telefonda **Ayarlar → Telefon hakkında** bölümünde **Yapım numarası** satırına yedi kez dokun. Bu satır **Yazılım bilgileri** altında olabilir.
-3. **Geliştirici seçenekleri → Kablosuz hata ayıklama → Eşleştirme koduyla cihaz eşleştir** yolunu aç. Bu işlem bilgisayara telefon üzerinde geniş yetki verir. Yalnızca kendi bilgisayarını eşleştir.
-4. Açılan penceredeki adresi (IP:port) ve altı haneli kodu PC’de ilk bölüme girip **Eşleştir**’e tıkla.
-5. Telefonda bir önceki sayfaya dön. Buradaki **IP adresi ve bağlantı noktası** değerini PC’de ikinci bölüme girip **Bağlan**’a tıkla. İki ekrandaki portlar genellikle farklıdır.
-6. Telefonda Bridge henüz kurulu değilse PC’de **Telefon paneli → APK yükle / güncelle** seçeneğini kullan. Ardından telefonda Bridge’i aç.
+3. Telefonda **Geliştirici seçenekleri → Kablosuz hata ayıklama** özelliğini aç. Yalnızca kendi bilgisayarını eşleştir. Bu işlem bilgisayara telefon üzerinde geniş yetki verir.
+4. PC’de **QR koduyla eşleştir**’e tıkla. Telefonda **Kablosuz hata ayıklama → QR koduyla cihaz eşleştir** seçeneğinden iki dakika içinde kodu tara. Telefonun normal kamera uygulamasını kullanma.
+5. Telefonda Bridge henüz kurulu değilse PC’de **Telefon paneli → APK yükle / güncelle** seçeneğini kullan. Ardından telefonda Bridge’i aç.
 
-Bridge sonraki açılışlarda telefonu otomatik arar. Bağlantı bekleniyorsa kablosuz hata ayıklamanın açık olduğunu kontrol et ve PC’de **Yeniden bağlan**’ı seç. Gerekirse 5. adımı güncel adresle tekrarla.
+**Elle eşleştirme** için telefonda **Eşleştirme koduyla cihaz eşleştir** seçeneğini aç. PC’de **Bağlantı ayarları** bölümüne açılan penceredeki IP:port ve altı haneli kodu girip **Eşleştir**’e tıkla. Ardından telefonun bir önceki sayfasındaki IP:port değerini ikinci bölüme girip **Bağlan**’ı seç. İki port genellikle farklıdır.
+
+Bridge sonraki açılışlarda telefonu otomatik arar. Bağlantı bekleniyorsa kablosuz hata ayıklamanın açık olduğunu kontrol et ve PC’de **Yeniden bağlan**’ı seç. Eşleştirme tamamlandıysa gerekirse yalnızca güncel bağlantı adresini gir.
 
 ## Özellikler
 
