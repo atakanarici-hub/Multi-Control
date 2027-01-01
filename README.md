@@ -2,9 +2,15 @@
 
 Telefonu ve bilgisayarı aynı Wi-Fi ağında kablosuz kullan. PC ekranını telefondan yönetebilir, telefonu ikinci ekrana dönüştürebilir, ses, dosya ve pano metni aktarabilirsin. Uygulama iki cihazda da **Bridge** adıyla açılır.
 
-**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.3/Multi-Control-Windows-1.7.3-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.3/Multi-Control-Android-1.7.apk)
+**[Windows 10 ve 11 için indir (64 bit)](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.0/Multi-Control-Windows-1.8.0-Setup.exe)** · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.8.0/Multi-Control-Android-1.8.apk)
 
 Windows 10 22H2 veya Windows 11 yüklü bir x64 bilgisayar ve kablosuz hata ayıklamayı destekleyen Android 11 veya daha yeni bir telefon gerekir. Windows kurulumu APK’yı da içerir.
+
+## Güncelleme
+
+1.7.x kullanıyorsan önce sistem tepsisinden **Bridge’den çık** ile kapatıp yukarıdaki Windows kurulumunu bir kez çalıştır. Ardından **Telefon paneli → APK güncelle** ile telefonu güncelle. Yeniden eşleştirme gerekmez.
+
+1.8.0 ve sonraki sürümlerde Bridge açılışta ve 12 saatte bir güncelleme arar. Bildirime veya **Güncellemeleri denetle** düğmesine tıkla. Onay verdiğinde kurulum dosyası indirilir ve doğrulanır. Açık paylaşımlar kapanır.
 
 ## İlk bağlantı
 
@@ -22,7 +28,7 @@ Bridge sonraki açılışlarda telefonu otomatik arar. Bağlantı bekleniyorsa k
 - **İkinci ekran** için kurulumda ekran sürücüsünü seçili bırak ve yönetici isteğini onayla. Telefonda **Bilgisayar ekranı** bölümünden konumu ve çözünürlüğü seç. Yalnızca ekran yansıtacaksan sürücü gerekmez.
 - **Telefon mikrofonu** için PC’de **Telefon paneli → VB-CABLE indir ve aç** seçeneğini kullan. **Install Driver** düğmesine tıkla ve PC’yi yeniden başlat. Bridge’de **CABLE Input**, görüşme uygulamasında **CABLE Output** seç.
 - **Ses merkezi** bölümünde **Telefon** seçildiğinde Bridge varsayılan PC çıkışını sessize alır. Aktarım bittiğinde önceki sessiz ayarını geri yükler.
-- **Kamera** önizlemesi her iki Windows sürümünde kullanılabilir. Telefonu Windows’un bağlı web kamerası olarak kullanmak için Windows 11 gerekir.
+- **Web kamerası** için telefonda **Araçlar → Bridge Camera** altında ön veya arka kamerayı seç. Kamera iznini ver ve telefonu yatay tut. Kamerayı başlattıktan sonra 64 bit DirectShow destekleyen görüşme uygulamanda **Bridge Camera** seç. Kamera listesi yenilenmezse görüşme uygulamasını yeniden aç. Telefondan çıkınca yayın durur.
+- **İkinci ekran açılmıyorsa** PC’de **Ekran paylaşımı → Ekranı onar** düğmesine bas ve yönetici onayı ver. Paylaşım kapalıyken sanal ekranın etkin olmaması normaldir. Gerekirse telefondan 1280 × 720 çözünürlüğünü seç.
 
 Pencereyi kapatınca Bridge sistem tepsisinde çalışmaya devam eder. Tamamen kapatmak için tepsi simgesine sağ tıklayıp **Bridge’den çık**’ı seç.
-
