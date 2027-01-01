@@ -2,11 +2,11 @@
 
 Bridge ile Windows bilgisayarını ve Android telefonunu aynı Wi-Fi ağında birlikte kullan. Telefonu ikinci ekrana dönüştür, PC’yi dokunarak yönet, ses çıkışını seç, dosya ve pano metni aktar. Uygulama iki cihazda da **Bridge** adıyla görünür.
 
-## Sürüm 1.7
+## Windows 1.7.1 ve Android 1.7
 
-[Windows 11 x64 kurulumunu indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7/Multi-Control-Windows-1.7-Setup.exe) · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7/Multi-Control-Android-1.7.apk)
+[Windows 11 x64 kurulumunu indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.1/Multi-Control-Windows-1.7.1-Setup.exe) · [Android APK’sını indir](https://github.com/atakanarici-hub/Multi-Control/releases/download/v1.7.1/Multi-Control-Android-1.7.apk)
 
-Windows 11 x64 ve kablosuz hata ayıklama destekli Android 11 veya üzeri gerekir. Galaxy S21 FE ile denendi. Windows yükleyicisi kod imzalama sertifikası taşımıyor. İndirdiğin dosyanın SHA-256 değerini [sürüm sayfasındaki](https://github.com/atakanarici-hub/Multi-Control/releases/tag/v1.7) değerle karşılaştırabilirsin.
+Windows 11 x64 ve kablosuz hata ayıklama destekli Android 11 veya üzeri gerekir. Galaxy S21 FE ile denendi. Windows yükleyicisi kod imzalama sertifikası taşımıyor. İndirdiğin dosyanın SHA-256 değerini [sürüm sayfasındaki](https://github.com/atakanarici-hub/Multi-Control/releases/tag/v1.7.1) değerle karşılaştırabilirsin.
 
 ## İlk bağlantı
 
@@ -20,8 +20,8 @@ Windows 11 x64 ve kablosuz hata ayıklama destekli Android 11 veya üzeri gereki
 
 ## İsteğe bağlı özellikler
 
-- **İkinci ekran** için [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases) gerekir. Test edilen sürücü MTT1337 kimliğini kullanır. Önce 1280 × 720 veya 1920 × 1080 seç. S21 FE oranında görüntü için sürücü ayarlarına 1560 × 720, 1872 × 864 veya 2340 × 1080 çözünürlüğünü 60 Hz olarak ekle. Telefonda ekran konumunu ve desteklenen çözünürlüğü seç. Çık ile paylaşımı bitir. Ana ekranı yansıtmak için sürücü gerekmez.
-- Telefon mikrofonunu görüşme uygulamalarında kullanmak için [VB-CABLE](https://vb-audio.com/Cable/) kur. Bridge’de CABLE Input, görüşme uygulamasında CABLE Output seç.
+- **İkinci ekran** için kurulumda seçili gelen sürücü seçeneğini açık bırak ve Windows yönetici isteğini onayla. Ekran kısa süre yanıp sönebilir. Yeni sürücü kurulumunda ayar dosyası yoksa S21 FE için 1560 × 720, 1872 × 864 ve 2340 × 1080 modları eklenir. Mevcut sürücü ve ayarlar korunur. Gerekirse Başlat → Multi Control → İkinci ekran sürücüsünü kur ile yeniden dene. Ana ekran yansıtma için sürücü gerekmez.
+- **Telefon mikrofonu** için Windows’ta Bridge → Telefon paneli → **VB-CABLE indir ve aç** seçeneğine tıkla. İnternet bağlantısı gerekir. Bridge resmi paketi indirir, doğrular ve açar. Üreticinin penceresinde Install Driver seçip bilgisayarı yeniden başlat. Bridge’de CABLE Input, görüşme uygulamasında CABLE Output seç. [VB-CABLE](https://vb-audio.com/Cable/) bağış desteklidir ve kendi kurulumuyla sunulur. Zaten kuruluysa bu adımı atla.
 - Kamera desteği Windows ve telefonun desteklediği özelliklere bağlıdır. Windows’un bağlı kamera özelliği için Windows’a Bağlantı eşleştirmesi ayrıca gerekir.
 
 ## Kapatma ve kaldırma
@@ -30,4 +30,4 @@ Windows 11 x64 ve kablosuz hata ayıklama destekli Android 11 veya üzeri gereki
 
 ## Bileşenler
 
-Windows paketi [scrcpy 5.2 ve ADB](https://github.com/Genymobile/scrcpy/releases/tag/v5.2) ile [NAudio 1.10.0](https://github.com/naudio/NAudio/tree/v1.10.0) içerir. Lisans bildirimleri kurulum klasöründedir. İsteğe bağlı sürücüler ayrı dağıtılır.
+Windows paketi [scrcpy 5.2 ve ADB](https://github.com/Genymobile/scrcpy/releases/tag/v5.2) ile [NAudio 1.10.0](https://github.com/naudio/NAudio/tree/v1.10.0) içerir. Lisans bildirimleri kurulum klasöründedir. [Virtual Display Driver 26.12.3](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3) ve [NefCon 1.14.0](https://github.com/nefarius/nefcon/releases/tag/v1.14.0) Windows paketine dahildir. Bridge kaldırıldığında sistem sürücüleri korunur.
